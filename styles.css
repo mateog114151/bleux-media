@@ -1,0 +1,719 @@
+/* === RESETEO GENERAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* === BARRA DE NAVEGACIÓN === */
+.barraNavegacion {
+  background-color: #2c1a4a ;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 109px;
+  height: 50px;
+  background-color: white;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.botonDescarga {
+  background-color: #6c5ce7;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* === SECCIÓN PRINCIPAL === */
+.seccionPrincipal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #2c1a4a 50%, transparent 50%), 
+              url('/img/hojasFondo.jpg') no-repeat center/cover;
+  padding: 80px 40px;
+  color: white;
+  min-height: 500px;
+  text-align: center;
+}
+
+.textoPrincipal {
+  flex: 1;
+  max-width: 500px;
+}
+
+.textoPrincipal h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.textoPrincipal p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #f0f0f0;
+}
+
+.botonesPrincipales {
+  display: flex;
+  gap: 20px;
+}
+
+.botonRosa {
+  background-color: #e84393;
+  color: white;
+  width: 100%;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.botonRosa:hover {
+  background-color: #d61c7d;
+}
+
+.botonContorno {
+  background-color: transparent;
+  width: 100%;
+  color: white;
+  padding: 12px 24px;
+  border: 2px solid white;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.botonContorno:hover {
+  background-color: white;
+  color: #2c1a4a;
+}
+
+.imagenPrincipal {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.maquetaTelefono {
+  width: 280px;
+  height: 403px;
+  background-color: white;
+  border-radius: 30px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.pantallaTelefono {
+  width: 100%;
+  height: 100%;
+  background-color: #f8f9fa;
+  border-radius: 20px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.encabezadoPantalla {
+  height: 40px;
+  background-color: #e9ecef;
+  border-radius: 8px;
+}
+
+.contenidoPantalla {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lineaContenido {
+  height: 15px;
+  background-color: #dee2e6;
+  border-radius: 4px;
+}
+
+.lineaContenido.corta {
+  width: 60%;
+}
+
+.lineaContenido.media {
+  width: 80%;
+}
+
+.botonContenido {
+  height: 45px;
+  background-color: #e84393;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* === CARACTERÍSTICAS === */
+.seccionCaracteristicas {
+  background-color: #f8f9fa;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tituloCaracteristicas {
+  font-size: 42px;
+  font-weight: bold;
+  color: #e84393;
+  margin-bottom: 70px;
+  text-align: center;
+}
+
+.contenidoCaracteristicas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 40px;
+}
+
+.imagenCaracteristica {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.maquetaLaptop {
+  width: 420px;
+  height: 280px;
+  background-color: #2c3e50;
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+}
+
+.pantallaLaptop {
+  width: 100%;
+  height: 100%;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.barraPantalla {
+  height: 20px;
+  background-color: #dee2e6;
+  border-radius: 4px;
+}
+
+.barraPantalla.corta {
+  width: 40%;
+}
+
+.barraPantalla.media {
+  width: 70%;
+}
+
+.resaltadoPantalla {
+  height: 30px;
+  background-color: #e84393;
+  border-radius: 6px;
+  width: 50%;
+  margin-top: 10px;
+}
+
+.textoCaracteristica {
+  flex: 1;
+  max-width: 500px;
+}
+
+.textoCaracteristica h3 {
+  color: #e84393;
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.textoCaracteristica p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.textoCaracteristica ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.textoCaracteristica ul li {
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 28px;
+}
+
+.textoCaracteristica ul li::before {
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+  color: #e84393;
+}
+
+.textoCaracteristica ul li:first-child::before {
+  content: '—';
+}
+
+.textoCaracteristica ul li:not(:first-child)::before {
+  content: '✓';
+}
+
+/* === PRECIOS === */
+.seccionPrecios {
+  background-color: #2c1a4a;
+  color: white;
+  padding: 80px 2rem;
+  text-align: center;
+}
+
+.seccionPrecios h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.subtituloPrecios {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 60px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.tarjetasPrecios {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+.tarjeta {
+  background-color: white;
+  color: #333;
+  border-radius: 15px;
+  padding: 40px 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.iconoTarjeta {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.tarjeta:nth-child(1) .iconoTarjeta {
+  background-color: #e84393;
+  color: white;
+}
+
+.tarjeta:nth-child(2) .iconoTarjeta,
+.tarjeta:nth-child(3) .iconoTarjeta {
+  background-color: #2d3436;
+  color: white;
+}
+
+.tarjeta h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.precio {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.periodoPrecio {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.tarjeta ul {
+  list-style: none;
+  margin: 30px 0;
+  text-align: left;
+}
+
+.tarjeta ul li {
+  margin-bottom: 12px;
+  padding-left: 25px;
+  position: relative;
+  font-size: 14px;
+}
+
+.tarjeta ul li::before {
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.tarjeta ul li.si::before {
+  content: '✓';
+  color: #27ae60;
+}
+
+.tarjeta ul li.no::before {
+  content: '✗';
+  color: #e74c3c;
+}
+
+.descripcionTarjeta {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.4;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.tarjeta button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.tarjeta:nth-child(1) button {
+  background-color: #e84393;
+  color: white;
+}
+
+.tarjeta:nth-child(2) button,
+.tarjeta:nth-child(3) button {
+  background-color: #2d3436;
+  color: white;
+}
+
+.tarjeta button:hover {
+  opacity: 0.9;
+}
+
+/* === PIE DE PÁGINA === */
+.seccionPie {
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 14px;
+  background-color: #f8f9fa;
+  color: #666;
+}
+
+.contenidoPie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.iconosSociales {
+  display: flex;
+  gap: 15px;
+  font-size: 20px;
+}
+
+.iconosSociales span {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.iconosSociales span:hover {
+  opacity: 0.7;
+}
+
+/* === RESPONSIVO === */
+
+
+
+@media (max-width: 1279px) {
+  .barraNavegacion {
+    padding: 1rem;
+  }
+
+  nav {
+    gap: 1.5rem;
+  }
+
+  .logo img {
+    width: 90px;
+    height: auto;
+  }
+  .textoPrincipal{
+    width: 80%;
+  }
+
+  .textoPrincipal h1 {
+    font-size: 36px;
+    width: 90%;
+  }
+
+  .textoPrincipal p {
+    font-size: 16px;
+    width: 90%;
+  }
+  .botonesPrincipales{
+    width: 90%;
+  }
+  .botonesPrincipales {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+
+}
+@media (max-width: 921px){
+  .seccionPrincipal {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .textoPrincipal {
+   width: 70%;
+}
+
+  .textoPrincipal h1 {
+    width: 90%;
+  }
+
+  .textoPrincipal p {
+    font-size: 18px;
+    width: 90%;
+  }
+
+  .botonesPrincipales {
+    width: 90%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .maquetaTelefono {
+    width: 70%;
+  }
+}
+@media (max-width: 768px) {
+  .seccionPrincipal {
+    justify-content: center;
+    text-align: center;
+  }
+  .textoPrincipal {
+    width: 80%;
+  }
+  .barraNavegacion {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .textoPrincipal h1 {
+    width: 90%;
+    font-size: 27px;
+    text-align: center;
+  }
+
+  .textoPrincipal p {
+    width: 90%;
+    font-size: 16px;
+    text-align: center;
+  }
+  .maquetaTelefono {
+    width: 70%;
+    height: auto;
+  }
+
+  .tarjetasPrecios {
+    flex-direction: column;
+    align-items: center;
+  }
+  .tarjeta {
+    width:80%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+  .botonesPrincipales {
+    width: 90%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .botonRosa { 
+    width: 100%;
+    padding: 12px;
+  }
+  .botonContorno {
+    width: 100%;
+    padding: 12px;
+  }
+ 
+
+  .contenidoCaracteristicas {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+
+
+
+  nav {
+    gap: 1rem;
+  }
+}
+
+
+
+@media (max-width: 480px) {
+  .barraNavegacion {
+    flex-direction: column;
+    align-items: center;
+  }
+  .botonDescarga{
+    padding: 0.4rem 0.6rem;
+  }
+  nav a{
+    font-size: 10px;
+  }
+
+  .logo img {
+    width: 80px;
+    height: auto;
+  }
+  .textoPrincipal {
+    width: 90%;
+    text-align: center;
+    
+  }
+
+  .textoPrincipal h1 {
+    font-size: 28px;
+  }
+
+  .textoPrincipal p {
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .botonesPrincipales {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .tarjetasPrecios {
+    flex-direction: column;
+    align-items: center;
+  }
+  .maquetaTelefono {
+    display:none;
+  }
+
+  .maquetaTelefono {
+    width: 240px;
+    height: auto;
+  }
+  .seccionPrincipal {
+    background-image: none;
+    background-color: #2c1a4a ;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+}
+
+@media (max-width: 352px){
+  .barraNavegacion {
+    padding: 0.5rem;
+  }
+  .botonDescarga{
+    padding: 0.4rem 0.6rem;
+  }
+  nav a{
+    font-size: 10px;
+  }
+  .logo img {
+    width: 70px;
+    height: auto;
+  }
+
+  .textoPrincipal h1 {
+    font-size: 24px;
+  }
+
+  .textoPrincipal p {
+    font-size: 14px;
+    width: 100%;
+  }
+
+  .botonesPrincipales {
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+}
+.maquetaLaptop {
+  display: none;
+}
